@@ -64,8 +64,8 @@ while the backup is written, so the database is always consistent.
 
 ## Sign in with Home Assistant
 
-Yuvomi can use your Home Assistant users instead of separate passwords. The
-app ships this as a small patch until Yuvomi includes it upstream.
+Yuvomi can use your Home Assistant users instead of separate passwords. This
+is built into Yuvomi since version 2.97.0.
 
 1. Set `homeassistant_url` to the address your browser uses for Home
    Assistant (e.g. `https://ha.example.com`) and enable `homeassistant_login`.

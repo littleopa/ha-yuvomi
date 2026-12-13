@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.100.0-1
+
+- Yuvomi 2.100.0.
+- Sign-in with Home Assistant is now part of Yuvomi itself (since 2.97.0), so the app no longer
+  patches the image. Options and existing account bindings stay the same.
+
 ## 2.84.0-3
 
 - Fix: the Yuvomi 2.84.0 image no longer ships `gosu` (upstream switched to `setpriv`), so the

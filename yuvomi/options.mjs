@@ -52,7 +52,7 @@ if (opts.behind_https_proxy) {
   env.SESSION_SECURE = 'true';
   env.TRUST_PROXY = '1';
 }
-// Anmeldung mit Home Assistant (patches/homeassistant-sso.patch). Die
+// Anmeldung mit Home Assistant (seit Yuvomi 2.97.0 eingebaut). Die
 // Server-Anfragen gehen ueber das interne Supervisor-Netz an Home Assistant.
 if (opts.homeassistant_login && opts.homeassistant_url) {
   env.HOMEASSISTANT_URL = opts.homeassistant_url.replace(/\/+$/, '');
